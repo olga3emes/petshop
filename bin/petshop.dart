@@ -1,3 +1,5 @@
+import 'dart:ffi';
+
 import 'package:petshop/database/supabase_client.dart';
 import 'package:petshop/extensions/precio_extension.dart';
 import 'package:petshop/models/animal.dart';
@@ -6,6 +8,7 @@ import 'package:petshop/models/caja.dart';
 import 'package:petshop/models/gato.dart';
 import 'package:petshop/models/mascota.dart';
 import 'package:petshop/models/cliente.dart';
+import 'package:petshop/models/par.dart';
 import 'package:petshop/models/pedido.dart';
 import 'package:petshop/models/perro.dart';
 import 'package:petshop/models/pez.dart';
@@ -127,6 +130,10 @@ mascotaRepository.add(mascota6);
 
 print(mascotaRepository.getAll().toString());
 
+
+var asignaturas= Par<String,double>('Fermin',0.0);
+
+print(asignaturas.toString());
 
   // var calculo1= calcularIVA(100.0);
   // print(calculo1);
