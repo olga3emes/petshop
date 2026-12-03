@@ -32,6 +32,8 @@ Iterable<String> informePrecios( List<Mascota> mascotas,) sync* {
 }
 
 
+
+
 Stream<String>eventos() async*{
   yield 'Inicio';
 
@@ -40,6 +42,24 @@ Stream<String>eventos() async*{
   yield 'Fin';
 
 }
+
+Stream<String> ventas() async* {
+  yield 'Venta de Toby';
+
+  await Future.delayed(
+    Duration(seconds: 2),
+  );
+
+  yield 'Venta de Luna';
+
+  await Future.delayed(
+    Duration(seconds: 2),
+  );
+
+  yield 'Venta de Nemo';
+}
+
+
 
 
 void main() async{
@@ -54,9 +74,12 @@ void main() async{
 //   ];
 //   print(informePrecios(catalogo));
 
-  await for(final evento in eventos()){
-    print(evento);
-  }
+  // await for(final evento in eventos()){
+  //   print(evento);
+  // }
 
+ await for(final venta in ventas()){
+    print(venta);
+  }
 
 }
