@@ -69,7 +69,7 @@ class Mascota extends Entidad{
     }
     @override
     String toString(){
-      return '$nombre ($especie)';
+      return '$nombre ($especie) - $observaciones';
     }
 
 
